@@ -1,6 +1,6 @@
 # Digital Twin Kebocoran Pipa Transmisi Gas Alam
 
-**Model first-principle + machine learning untuk deteksi, lokalisasi, dan estimasi ukuran kebocoran, serta analisis konsekuensinya (jet fire dan dispersi gas)**
+**Model first-principle + machine learning untuk deteksi, lokalisasi dan estimasi ukuran kebocoran serta analisis konsekuensinya (jet fire dan dispersi gas)**
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/romyirvan/pipeline-leak-digital-twin/blob/main/notebooks/Pipeline_Leak_Digital_Twin.ipynb)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
