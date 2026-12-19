@@ -6,7 +6,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-> *Data Analytics in Process Safety*
+> *Data Analytics in Process Safety*.
 > Departemen Teknik Kimia, Fakultas Teknik, Universitas Indonesia
 > **Nama / NPM:** Romy Irvan Prasetyo / 2506668500
 
