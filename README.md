@@ -6,7 +6,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-> Tugas Pengganti UAS: *Data Analytics in Process Safety*
+> *Data Analytics in Process Safety*
 > Departemen Teknik Kimia, Fakultas Teknik, Universitas Indonesia
 > **Nama / NPM:** Romy Irvan Prasetyo / 2506668500
 
@@ -14,7 +14,7 @@
 
 ## Ringkasan
 
-Kebocoran pipa gas bertekanan tinggi dapat memicu **jet fire**, **flash fire**, atau **ledakan awan uap**. Data kebocoran nyata sangat langka, jadi proyek ini membangun **digital twin** pipa gas 24 inci sepanjang 100 km yang menggabungkan dua pendekatan:
+Kebocoran pipa gas bertekanan tinggi dapat memicu **jet fire**, **flash fire** atau **ledakan awan uap**. Proyek ini membangun **digital twin** pipa gas 24 inci sepanjang 100 km yang menggabungkan dua pendekatan:
 
 | Pendekatan | Isi |
 |---|---|
@@ -89,7 +89,7 @@ Daftar isi notebook:
 9. Simulasi transien dan *real-time monitoring*
 10. Analisis konsekuensi
 11. `diagnose()` *end-to-end*
-12. Kesimpulan, keterbatasan, dan saran
+12. Kesimpulan, keterbatasan dan saran
 13. Referensi
 
 ## Struktur repositori
